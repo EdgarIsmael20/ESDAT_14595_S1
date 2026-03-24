@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37012.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "listaenlazada", "listaenlazada\listaenlazada.csproj", "{D566642D-7E34-4731-A60A-A9000E2BDEE9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D566642D-7E34-4731-A60A-A9000E2BDEE9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D566642D-7E34-4731-A60A-A9000E2BDEE9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D566642D-7E34-4731-A60A-A9000E2BDEE9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D566642D-7E34-4731-A60A-A9000E2BDEE9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A35B8774-3B83-4917-A8EB-CFA75EBA9703}
+	EndGlobalSection
+EndGlobal
